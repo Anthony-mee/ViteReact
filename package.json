@@ -1,0 +1,29 @@
+{
+  "name": "vite-react",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000V\u0000i\u0000t\u0000e\u0000R\u0000e\u0000a\u0000c\u0000t\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anthony-mee/ViteReact.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anthony-mee/ViteReact/issues"
+  },
+  "homepage": "https://github.com/Anthony-mee/ViteReact#readme",
+  "dependencies": {
+    "mongoose": "^8.20.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "post": "^0.0.1",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17"
+  }
+}
